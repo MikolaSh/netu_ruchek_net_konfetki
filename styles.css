@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+}
+
+.netu_ruchek_net_confetki__wrap {
+  width: 100vw;
+  height: 100vh;
+
+  position: relative;
+}
+
+.netu_ruchek_net_confetki {
+  font-family: "Montserrat";
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: 400;
+  position: absolute;
+
+  display: block;
+}
